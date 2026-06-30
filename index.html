@@ -1,0 +1,1693 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroPalm Bangka Belitung - Solusi Pupuk Premium & Herbisida Sawit</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .product-card:hover .product-image {
+            transform: scale(1.06) translateY(-8px);
+        }
+        /* Soft pulsing glow for premium items */
+        .premium-glow {
+            box-shadow: 0 10px 30px -5px rgba(16, 185, 129, 0.2);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                            950: '#022c22',
+                        },
+                        gold: {
+                            50: '#fefce8',
+                            100: '#fef9c3',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                        },
+                        earth: {
+                            50: '#fafaf9',
+                            100: '#f5f5f4',
+                            200: '#e7e5e4',
+                            800: '#292524',
+                            900: '#1c1917',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-earth-50 text-earth-800 antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-brand-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-2">
+                    <div class="p-2 bg-brand-600 rounded-xl text-white shadow-md shadow-brand-600/10">
+                        <i data-lucide="sprout" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-bold text-brand-950 tracking-tight">Agro<span class="text-brand-600">Palm™</span></span>
+                        <span class="block text-[9px] text-brand-700 font-bold tracking-widest uppercase">Bangka Belitung Regional</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden lg:flex items-center gap-7 font-semibold text-earth-800 text-sm">
+                    <a href="#fitur" class="hover:text-brand-600 transition-colors">Keunggulan</a>
+                    <a href="#produk" class="hover:text-brand-600 transition-colors">Varian & Harga Babel</a>
+                    <a href="#masalah-solusi" class="hover:text-brand-600 transition-colors">Hama & Jamur</a>
+                    <a href="#kalkulator" class="hover:text-brand-600 transition-colors">Kalkulator Dosis</a>
+                    <a href="#testimoni" class="hover:text-brand-600 transition-colors">Testimoni</a>
+                    <a href="#faq" class="hover:text-brand-600 transition-colors">FAQ</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="hidden md:flex">
+                    <a href="#kontak" class="inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-semibold px-5 py-2.5 rounded-xl transition-all duration-300 shadow-lg shadow-brand-600/20 hover:shadow-brand-700/30">
+                        <i data-lucide="phone-call" class="w-4 h-4"></i>
+                        <span>Pemesanan Babel</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden p-2 text-earth-800 hover:text-brand-600 focus:outline-none">
+                    <i data-lucide="menu" class="w-6 h-6" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-brand-100 px-4 pt-2 pb-6 space-y-3 shadow-lg">
+            <a href="#fitur" class="block px-3 py-2 rAounded-lg text-earth-800 hover:bg-brand-50 hover:text-brand-600 font-medium">Keunggulan</a>
+            <a href="#produk" class="block px-3 py-2 rounded-lg text-earth-800 hover:bg-brand-50 hover:text-brand-600 font-medium">Varian & Harga Babel</a>
+            <a href="#masalah-solusi" class="block px-3 py-2 rounded-lg text-earth-800 hover:bg-brand-50 hover:text-brand-600 font-medium">Hama & Jamur</a>
+            <a href="#kalkulator" class="block px-3 py-2 rounded-lg text-earth-800 hover:bg-brand-50 hover:text-brand-600 font-medium">Kalkulator Dosis</a>
+            <a href="#testimoni" class="block px-3 py-2 rounded-lg text-earth-800 hover:bg-brand-50 hover:text-brand-600 font-medium">Testimoni</a>
+            <a href="#faq" class="block px-3 py-2 rounded-lg text-earth-800 hover:bg-brand-50 hover:text-brand-600 font-medium">FAQ</a>
+            <a href="#kontak" class="flex items-center justify-center gap-2 bg-brand-600 text-white font-semibold py-3 rounded-xl">
+                <i data-lucide="phone-call" class="w-4 h-4"></i>
+                <span>Pemesanan Babel</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-brand-950 via-brand-900 to-brand-950 text-white py-20 lg:py-32">
+        <!-- Background Pattern/Overlay -->
+        <div class="absolute inset-0 opacity-5 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="absolute -top-40 -right-40 w-96 h-96 bg-brand-500 rounded-full blur-[120px] opacity-25"></div>
+        <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-gold-500 rounded-full blur-[120px] opacity-25"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Hero Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-brand-900/80 border border-brand-700 px-4 py-2 rounded-full text-brand-300 text-sm font-semibold">
+                        <span class="flex h-2 w-2 rounded-full bg-gold-500 animate-pulse"></span>
+                        Distribusi Resmi Wilayah Kepulauan Bangka Belitung
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 via-emerald-300 to-yellow-500 drop-shadow-sm">
+                            Maksimalkan Hasil Sawit Bumi Serumpun Sebalai
+                        </span>
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-brand-100 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Formula nutrisi mikro-granular, herbisida, dan pembenah tanah khusus dari **AgroPalm™** yang dirancang untuk menaklukkan tantangan lahan pasiran bekas galian timah dan tanah merah masam khas Bangka Belitung.
+                    </p>
+
+                    <!-- Trust Stats -->
+                    <div class="grid grid-cols-3 gap-4 pt-4 max-w-md mx-auto lg:mx-0 border-t border-brand-800">
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-bold text-gold-500">Gudang Babel</p>
+                            <p class="text-xs text-brand-300">Pangkalpinang & Belitung</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-bold text-gold-500">Hemat Ongkir</p>
+                            <p class="text-xs text-brand-300">Pengiriman Lokal</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-bold text-gold-500">Harga Rill</p>
+                            <p class="text-xs text-brand-300">Standar Harga Agen</p>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+                        <a href="#produk" class="inline-flex items-center justify-center gap-2 bg-gold-500 hover:bg-gold-600 text-brand-950 font-bold px-8 py-4 rounded-xl transition-all duration-300 shadow-lg shadow-gold-500/20 hover:-translate-y-0.5">
+                            Lihat Varian & Harga Babel
+                            <i data-lucide="grid" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#masalah-solusi" class="inline-flex items-center justify-center gap-2 bg-transparent hover:bg-white/10 border border-slate-700 hover:border-slate-500 text-white font-semibold px-8 py-4 rounded-xl transition-all duration-300">
+                            <i data-lucide="help-circle" class="w-5 h-5"></i>
+                            Menu Masalah & Solusi
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Image Showcase (Glow Flagship Product) -->
+                <div class="lg:col-span-5 relative">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-brand-600 to-gold-500 rounded-2xl transform rotate-3 scale-102 opacity-20 blur-sm"></div>
+                    <div class="relative bg-brand-950 border border-brand-800 rounded-2xl p-6 shadow-2xl overflow-hidden premium-glow">
+                        
+                        <div class="absolute top-4 right-4 bg-yellow-500 text-brand-950 font-bold text-[10px] uppercase tracking-wider px-3 py-1.5 rounded-full z-10 shadow-md">
+                            BEST SELLER DI BABEL
+                        </div>
+                        
+                        <!-- Premium 3D SVG Render representing a highly realistic sack bag of AgroPalm BOOSTER-MAX -->
+                        <div class="w-full h-80 bg-gradient-to-b from-brand-950 to-brand-900 rounded-xl flex flex-col items-center justify-center relative overflow-hidden mb-6">
+                            <div class="absolute inset-0 opacity-5 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:12px_12px]"></div>
+                            
+                            <!-- High fidelity SVG of Sack Bag with shadows, highlights and sewing lines -->
+                            <svg class="w-48 h-64 drop-shadow-2xl filter hover:brightness-105 transition-all duration-500" viewBox="0 0 120 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="bagGradMain" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#10b981" />
+                                        <stop offset="40%" stop-color="#059669" />
+                                        <stop offset="100%" stop-color="#047857" />
+                                    </linearGradient>
+                                    <linearGradient id="goldBanner" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#d97706" />
+                                        <stop offset="50%" stop-color="#f59e0b" />
+                                        <stop offset="100%" stop-color="#d97706" />
+                                    </linearGradient>
+                                    <!-- Linear gradient for realistic 3D cylinder light cylinder/pouch fold effect -->
+                                    <linearGradient id="pouchShade" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#000000" stop-opacity="0.35"/>
+                                        <stop offset="15%" stop-color="#ffffff" stop-opacity="0.1"/>
+                                        <stop offset="50%" stop-color="#ffffff" stop-opacity="0.0"/>
+                                        <stop offset="85%" stop-color="#000000" stop-opacity="0.1"/>
+                                        <stop offset="100%" stop-color="#000000" stop-opacity="0.5"/>
+                                    </linearGradient>
+                                    <clipPath id="bagClip">
+                                        <path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z"/>
+                                    </clipPath>
+                                </defs>
+                                
+                                <!-- Realistic Bag Back Shadow -->
+                                <ellipse cx="60" cy="141" rx="35" ry="5" fill="#000" fill-opacity="0.5" />
+                                
+                                <!-- Main Bag Body -->
+                                <path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z" fill="url(#bagGradMain)" stroke="#34d399" stroke-width="1.5" />
+                                
+                                <!-- Clipped artwork inside bag for realistic edge curves -->
+                                <g clip-path="url(#bagClip)">
+                                    <!-- Top Sewed Fold -->
+                                    <path d="M15 24 C 40 29, 80 29, 105 24 L 105 34 C 80 39, 40 39, 15 34 Z" fill="url(#goldBanner)" opacity="0.9"/>
+                                    <path d="M15 24 C 40 29, 80 29, 105 24" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2,2"/>
+                                    
+                                    <!-- Brand Label Frame -->
+                                    <rect x="28" y="48" width="64" height="66" rx="5" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+                                    
+                                    <!-- Inner Label Artwork -->
+                                    <path d="M28 48 H92 V64 H28 Z" fill="#064e3b" />
+                                    <text x="60" y="58" fill="#ffffff" font-size="7" font-weight="900" text-anchor="middle" font-family="system-ui, sans-serif" letter-spacing="1">AGRO PALM</text>
+                                    
+                                    <!-- Logo Sawit inside label -->
+                                    <path d="M60 67 C53 67, 51 74, 51 81 C55 81, 58 74, 60 71 C62 74, 65 81, 69 81 C69 74, 67 67, 60 67 Z" fill="#059669"/>
+                                    <rect x="58" y="79" width="4" height="11" rx="0.5" fill="#ca8a04"/>
+                                    
+                                    <!-- Product Name Badge -->
+                                    <rect x="34" y="94" width="52" height="11" rx="2" fill="#d97706" />
+                                    <text x="60" y="102" fill="#ffffff" font-size="6" font-weight="bold" text-anchor="middle" font-family="system-ui, sans-serif">BOOSTER-MAX</text>
+                                    <text x="60" y="111" fill="#1e293b" font-size="4" font-weight="extrabold" text-anchor="middle" font-family="system-ui, sans-serif">ORGANOMINERAL TM</text>
+                                    
+                                    <!-- Weight Badge -->
+                                    <rect x="48" y="122" width="24" height="8" rx="4" fill="#1e293b" />
+                                    <text x="60" y="128" fill="#ffffff" font-size="4" font-weight="bold" text-anchor="middle" font-family="system-ui, sans-serif">NETTO 50 KG</text>
+                                </g>
+
+                                <!-- Pouch volumetric 3D shading overlay -->
+                                <path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z" fill="url(#pouchShade)" pointer-events="none" />
+                                
+                                <!-- Stitching Details at the bottom -->
+                                <path d="M28 134 C50 140, 70 140, 92 134" stroke="#b45309" stroke-width="1.5" stroke-dasharray="1.5, 1.5"/>
+                            </svg>
+                            
+                            <!-- Ambient glowing reflection -->
+                            <div class="absolute inset-0 bg-gradient-to-tr from-white/5 to-transparent pointer-events-none"></div>
+                        </div>
+
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm font-semibold text-brand-300">PUPUK UNGGULAN BANGKA BELITUNG</span>
+                                <div class="flex text-yellow-400">
+                                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                </div>
+                            </div>
+                            <h3 class="text-xl font-bold text-white">AgroPalm™ BOOSTER-MAX</h3>
+                            <p class="text-xs text-brand-200 leading-relaxed">Rekomendasi terbaik Dinas Pertanian & Koperasi Babel untuk mendongkrak tonase TBS.</p>
+                            <div class="flex items-center justify-between pt-2 border-t border-brand-800">
+                                <div class="text-left">
+                                    <p class="text-xs text-brand-300">Harga Spesial Babel</p>
+                                    <p class="text-base font-extrabold text-gold-500">Rp 510.000 <span class="text-[10px] text-brand-300 font-normal">/ Sak</span></p>
+                                </div>
+                                <a href="#kontak" class="bg-brand-600 hover:bg-brand-500 text-white text-xs font-bold px-4 py-2.5 rounded-lg transition-colors shadow-md shadow-brand-600/10">
+                                    Ambil di Agen Babel
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Keunggulan Section (Earthy Soft Emerald Tint Background) -->
+    <section id="fitur" class="py-20 bg-brand-50/40 relative">
+        <div class="absolute top-0 left-0 right-0 h-24 bg-gradient-to-b from-earth-50 to-transparent"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-600 font-extrabold tracking-wider uppercase text-xs">FORMULA SPESIFIK TANAH BABEL</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-950 tracking-tight">Kualitas Premium Menjawab Tantangan Lahan Babel</h2>
+                <p class="text-lg text-earth-800/80">Teknologi pupuk organomineral **AgroPalm™** dirancang khusus menghadapi karakteristik tanah di Kepulauan Bangka Belitung.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-3xl border border-brand-100 shadow-sm hover:shadow-xl hover:border-brand-300 transition-all duration-300 hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-brand-50 text-brand-700 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="shield-alert" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-950 mb-3">Rehabilitasi Lahan Pasiran</h3>
+                    <p class="text-earth-800/80 text-sm leading-relaxed">Asam humat dalam formula kami mampu mengikat unsur hara dan air di tanah berpasir (tanah bekas tambang timah), mencegah pupuk hilang terbilas air.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-3xl border border-brand-100 shadow-sm hover:shadow-xl hover:border-brand-300 transition-all duration-300 hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-brand-50 text-brand-700 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="award" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-950 mb-3">Ketahanan Cuaca & Trek</h3>
+                    <p class="text-earth-800/80 text-sm leading-relaxed">Menstimulasi pembungaan betina secara konsisten di musim trek kering yang sering melanda wilayah pesisir Kepulauan Babel.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-3xl border border-brand-100 shadow-sm hover:shadow-xl hover:border-brand-300 transition-all duration-300 hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-brand-50 text-brand-700 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="truck" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-950 mb-3">Gudang & Stok Lokal Babel</h3>
+                    <p class="text-earth-800/80 text-sm leading-relaxed">Stok selalu siap sedia di gudang utama kami di Pangkalpinang dan agen Belitung. Bebas khawatir masalah delay logistik kapal laut.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Katalog & Herbisida Section -->
+    <section id="produk" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-12 space-y-4">
+                <span class="text-brand-600 font-extrabold tracking-wider uppercase text-xs">KATALOG LENGKAP DISTRIBUTOR BABEL</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-950 tracking-tight">Katalog Produk & Herbisida AgroPalm™</h2>
+                <p class="text-lg text-earth-800/80">Disajikan dengan kemasan 3D premium asli dan harga rata-rata rill tingkat distributor Bangka Belitung.</p>
+            </div>
+
+            <!-- Tab Filter Kategori -->
+            <div class="flex justify-center gap-3 mb-12 flex-wrap">
+                <button onclick="filterKategori('semua')" id="btn-tab-semua" class="px-6 py-2.5 rounded-full font-bold text-sm bg-brand-600 text-white shadow-md transition-all">Semua Varian</button>
+                <button onclick="filterKategori('pupuk')" id="btn-tab-pupuk" class="px-6 py-2.5 rounded-full font-bold text-sm bg-stone-100 text-earth-800 hover:bg-stone-200 transition-all">Pupuk Premium</button>
+                <button onclick="filterKategori('herbisida')" id="btn-tab-herbisida" class="px-6 py-2.5 rounded-full font-bold text-sm bg-stone-100 text-earth-800 hover:bg-stone-200 transition-all">Herbisida Khusus</button>
+                <button onclick="filterKategori('proteksi')" id="btn-tab-proteksi" class="px-6 py-2.5 rounded-full font-bold text-sm bg-stone-100 text-earth-800 hover:bg-stone-200 transition-all">Anti Jamur & Proteksi</button>
+            </div>
+
+            <!-- Products Grid with customized Visuals & Price Tag -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Product 1: AgroPalm™ BOOSTER-MAX (Fase TM) -->
+                <div class="product-item-card pupuk-item product-card bg-stone-50/50 rounded-3xl overflow-hidden border border-brand-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all duration-300">
+                    <div class="p-6 bg-gradient-to-br from-orange-500/5 to-gold-500/5 flex justify-center items-center h-56 relative overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-orange-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Fase TM (Generatif)</span>
+                        
+                        <!-- 3D Sack Vector Illustration (Oranye-Gold) -->
+                        <div class="product-image transition-transform duration-300">
+                            <svg class="w-32 h-44 drop-shadow-xl" viewBox="0 0 120 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="gBagOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#ea580c"/><stop offset="100%" stop-color="#7c2d12"/>
+                                    </linearGradient>
+                                    <linearGradient id="goldTop" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#eab308"/><stop offset="100%" stop-color="#ca8a04"/>
+                                    </linearGradient>
+                                    <clipPath id="bagClip1"><path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z"/></clipPath>
+                                </defs>
+                                <ellipse cx="60" cy="141" rx="30" ry="4" fill="#000" fill-opacity="0.4" />
+                                <path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z" fill="url(#gBagOrange)" stroke="#f97316" stroke-width="1.5"/>
+                                <g clip-path="url(#bagClip1)">
+                                    <path d="M15 24 C 40 29, 80 29, 105 24 L 105 34 C 80 39, 40 39, 15 34 Z" fill="url(#goldTop)"/>
+                                    <path d="M15 24 C 40 29, 80 29, 105 24" stroke="#ffffff" stroke-dasharray="2,2"/>
+                                    <rect x="28" y="48" width="64" height="66" rx="4" fill="#ffffff" stroke="#f97316" stroke-width="1.5" />
+                                    <rect x="28" y="48" width="64" height="15" fill="#ea580c"/>
+                                    <text x="60" y="58" fill="#ffffff" font-size="7" font-weight="900" text-anchor="middle" font-family="sans-serif">AGRO PALM</text>
+                                    <circle cx="60" cy="74" r="8" fill="#ea580c"/>
+                                    <path d="M57 74 L60 71 L63 74 L60 77 Z" fill="#ffffff"/>
+                                    <rect x="34" y="93" width="52" height="11" rx="1.5" fill="#7c2d12" />
+                                    <text x="60" y="101" fill="#ffffff" font-size="5.5" font-weight="bold" text-anchor="middle" font-family="sans-serif">BOOSTER-MAX</text>
+                                    <text x="60" y="111" fill="#ea580c" font-size="3.5" font-weight="extrabold" text-anchor="middle" font-family="sans-serif">PREMIUM TM</text>
+                                    <rect x="48" y="122" width="24" height="8" rx="3" fill="#1e293b" />
+                                    <text x="60" y="128" fill="#ffffff" font-size="4" font-weight="bold" text-anchor="middle" font-family="sans-serif">50 KG</text>
+                                </g>
+                                <path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z" fill="url(#pouchShade)" pointer-events="none" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-base font-bold text-brand-950">AgroPalm™ BOOSTER-MAX</h3>
+                            <p class="text-[11px] text-brand-700 mb-2 font-semibold">Tipe: Karung Tenun Laminasi Glos (50kg)</p>
+                            <p class="text-earth-800/80 text-xs leading-relaxed">Mendongkrak berat janjang kelapa sawit rata-rata (BJR) secara dramatis di lahan mineral maupun pasiran Babel.</p>
+                        </div>
+                        <div class="pt-3 border-t border-brand-100 flex items-center justify-between">
+                            <div class="text-left">
+                                <span class="block text-[9px] text-brand-700 font-semibold">Harga Babel</span>
+                                <span class="text-xs font-extrabold text-brand-950">Rp 510.000 <span class="text-[9px] text-earth-800/60 font-normal">/ Sak</span></span>
+                            </div>
+                            <a href="#kontak" onclick="setProductInterest('AgroPalm™ BOOSTER-MAX')" class="bg-brand-600 hover:bg-brand-700 text-white text-[10px] font-bold px-3 py-2 rounded-xl transition-colors shadow-sm">Tanya Agen</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2: AgroPalm™ VEGE-GROW (Fase TBM) -->
+                <div class="product-item-card pupuk-item product-card bg-stone-50/50 rounded-3xl overflow-hidden border border-brand-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all duration-300">
+                    <div class="p-6 bg-gradient-to-br from-brand-500/5 to-brand-700/5 flex justify-center items-center h-56 relative overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-brand-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Fase TBM (Vegetatif)</span>
+                        
+                        <!-- 3D Sack Vector Illustration (Hijau Emerald) -->
+                        <div class="product-image transition-transform duration-300">
+                            <svg class="w-32 h-44 drop-shadow-xl" viewBox="0 0 120 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="gBagGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#064e3b"/>
+                                    </linearGradient>
+                                    <clipPath id="bagClip2"><path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z"/></clipPath>
+                                </defs>
+                                <ellipse cx="60" cy="141" rx="30" ry="4" fill="#000" fill-opacity="0.4" />
+                                <path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z" fill="url(#gBagGreen)" stroke="#10b981" stroke-width="1.5"/>
+                                <g clip-path="url(#bagClip2)">
+                                    <path d="M15 24 C 40 29, 80 29, 105 24 L 105 34 C 80 39, 40 39, 15 34 Z" fill="#34d399"/>
+                                    <path d="M15 24 C 40 29, 80 29, 105 24" stroke="#ffffff" stroke-dasharray="2,2"/>
+                                    <rect x="28" y="48" width="64" height="66" rx="4" fill="#ffffff" stroke="#10b981" stroke-width="1.5" />
+                                    <rect x="28" y="48" width="64" height="15" fill="#064e3b"/>
+                                    <text x="60" y="58" fill="#ffffff" font-size="7" font-weight="900" text-anchor="middle" font-family="sans-serif">AGRO PALM</text>
+                                    <circle cx="60" cy="74" r="8" fill="#059669"/>
+                                    <path d="M57 76 C57 72, 60 70, 63 71 C63 75, 60 77, 57 76 Z" fill="#ffffff"/>
+                                    <rect x="34" y="93" width="52" height="11" rx="1.5" fill="#064e3b" />
+                                    <text x="60" y="101" fill="#ffffff" font-size="6" font-weight="bold" text-anchor="middle" font-family="sans-serif">VEGE-GROW</text>
+                                    <text x="60" y="111" fill="#10b981" font-size="4" font-weight="extrabold" text-anchor="middle" font-family="sans-serif">FORMULA VEGETATIF</text>
+                                    <rect x="48" y="122" width="24" height="8" rx="3" fill="#1e293b" />
+                                    <text x="60" y="128" fill="#ffffff" font-size="4" font-weight="bold" text-anchor="middle" font-family="sans-serif">50 KG</text>
+                                </g>
+                                <path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z" fill="url(#pouchShade)" pointer-events="none" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-base font-bold text-brand-950">AgroPalm™ VEGE-GROW</h3>
+                            <p class="text-[11px] text-brand-700 mb-2 font-semibold">Tipe: Karung Tenun (50kg)</p>
+                            <p class="text-earth-800/80 text-xs leading-relaxed">Khusus kelapa sawit usia muda (TBM). Mempercepat pembesaran diameter pelepah sawit muda di Babel.</p>
+                        </div>
+                        <div class="pt-3 border-t border-brand-100 flex items-center justify-between">
+                            <div class="text-left">
+                                <span class="block text-[9px] text-brand-700 font-semibold">Harga Babel</span>
+                                <span class="text-xs font-extrabold text-brand-950">Rp 445.000 <span class="text-[10px] text-earth-800/60 font-normal">/ Sak</span></span>
+                            </div>
+                            <a href="#kontak" onclick="setProductInterest('AgroPalm™ VEGE-GROW')" class="bg-brand-600 hover:bg-brand-700 text-white text-[10px] font-bold px-3 py-2 rounded-xl transition-colors shadow-sm">Tanya Agen</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3: AgroPalm™ FOLIAR-SHIELD (Cairan Semprot) -->
+                <div class="product-item-card pupuk-item product-card bg-stone-50/50 rounded-3xl overflow-hidden border border-brand-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all duration-300">
+                    <div class="p-6 bg-gradient-to-br from-cyan-500/5 to-blue-500/5 flex justify-center items-center h-56 relative overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-cyan-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Semprot Daun</span>
+                        
+                        <!-- 3D Glossy Jerigen/Bottle Vector Illustration -->
+                        <div class="product-image transition-transform duration-300">
+                            <svg class="w-28 h-44 drop-shadow-xl" viewBox="0 0 100 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="gBottleCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#06b6d4"/><stop offset="100%" stop-color="#0891b2"/>
+                                    </linearGradient>
+                                    <linearGradient id="glossEffect" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3"/>
+                                        <stop offset="30%" stop-color="#ffffff" stop-opacity="0.0"/>
+                                        <stop offset="70%" stop-color="#ffffff" stop-opacity="0.0"/>
+                                        <stop offset="100%" stop-color="#000000" stop-opacity="0.2"/>
+                                    </linearGradient>
+                                </defs>
+                                <ellipse cx="50" cy="122" rx="22" ry="3" fill="#000" fill-opacity="0.3" />
+                                <rect x="35" y="10" width="30" height="8" rx="2" fill="#0891b2" />
+                                <rect x="42" y="18" width="16" height="10" fill="#e0f7fa" />
+                                <path d="M30 40 H70" stroke="#0891b2" stroke-width="6" stroke-linecap="round"/>
+                                <path d="M25 35 C25 35, 50 34, 75 35 C80 35, 84 40, 84 46 L 80 116 C80 120, 76 122, 70 122 L 30 122 C24 122, 20 120, 20 116 L 16 46 C16 40, 20 35, 25 35 Z" fill="url(#gBottleCyan)" stroke="#0e7490" stroke-width="2"/>
+                                <path d="M25 35 C25 35, 50 34, 75 35 C80 35, 84 40, 84 46 L 80 116 C80 120, 76 122, 70 122 L 30 122 C24 122, 20 120, 20 116 L 16 46 C16 40, 20 35, 25 35 Z" fill="url(#glossEffect)" pointer-events="none"/>
+                                <path d="M22 50 L 25 116" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+                                <rect x="25" y="58" width="50" height="48" rx="2" fill="#ffffff" />
+                                <rect x="25" y="58" width="50" height="12" fill="#0891b2" />
+                                <text x="50" y="66" fill="#ffffff" font-size="5" font-weight="900" text-anchor="middle" font-family="sans-serif">AGRO PALM</text>
+                                <text x="50" y="82" fill="#0891b2" font-size="6" font-weight="extrabold" text-anchor="middle" font-family="sans-serif">FOLIAR-SHIELD</text>
+                                <text x="50" y="90" fill="#0e7490" font-size="4" font-weight="bold" text-anchor="middle" font-family="sans-serif">LIQUID CONCENTRATE</text>
+                                <rect x="42" y="96" width="16" height="6" rx="2" fill="#1e293b" />
+                                <text x="50" y="101" fill="#ffffff" font-size="3.5" font-weight="bold" text-anchor="middle" font-family="sans-serif">5 LITER</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-base font-bold text-brand-950">AgroPalm™ FOLIAR-SHIELD</h3>
+                            <p class="text-xs text-brand-700 mb-3 font-semibold">Tipe: Jerigen HDPE (5 Liter)</p>
+                            <p class="text-earth-800/80 text-sm leading-relaxed">Mengatasi defisiensi hara mikro dengan cepat via penyerapan stomata daun sawit.</p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <div class="text-left">
+                                <span class="block text-[9px] text-brand-700 font-semibold">Harga Babel</span>
+                                <span class="text-xs font-extrabold text-brand-950">Rp 260.000 <span class="text-[10px] text-slate-500 font-normal">/ Jerigen</span></span>
+                            </div>
+                            <a href="#kontak" onclick="setProductInterest('AgroPalm™ FOLIAR-SHIELD')" class="bg-brand-600 hover:bg-brand-700 text-white text-[10px] font-bold px-3 py-2 rounded-xl transition-colors shadow-sm">Tanya Agen</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4: AgroPalm™ HUMIC-VITAL (Pembenah Lahan Pasiran) -->
+                <div class="product-item-card pupuk-item product-card bg-stone-50/50 rounded-3xl overflow-hidden border border-brand-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all duration-300">
+                    <div class="p-6 bg-gradient-to-br from-slate-600/5 to-slate-800/5 flex justify-center items-center h-56 relative overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-slate-700 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Pembenah Lahan</span>
+                        
+                        <!-- 3D Matte Bucket Vector Illustration -->
+                        <div class="product-image transition-transform duration-300">
+                            <svg class="w-32 h-44 drop-shadow-xl" viewBox="0 0 100 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="gBucket" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#334155"/><stop offset="100%" stop-color="#1e293b"/>
+                                    </linearGradient>
+                                </defs>
+                                <ellipse cx="50" cy="120" rx="25" ry="3.5" fill="#000" fill-opacity="0.4" />
+                                <path d="M22 50 C12 25, 88 25, 78 50" stroke="#94a3b8" stroke-width="2.5" fill="none"/>
+                                <ellipse cx="50" cy="45" rx="32" ry="5.5" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+                                <path d="M19 46 L 27 114 C27 118, 32 121, 38 121 L 62 121 C68 121, 73 118, 73 114 L 81 46 Z" fill="url(#gBucket)" stroke="#1e293b" stroke-width="1.5"/>
+                                <ellipse cx="50" cy="47" rx="31" ry="4.5" fill="#334155"/>
+                                <rect x="25" y="65" width="50" height="42" rx="1.5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+                                <rect x="25" y="65" width="50" height="12" fill="#1e293b" />
+                                <text x="50" y="73" fill="#ffffff" font-size="4.5" font-weight="900" text-anchor="middle" font-family="sans-serif">AGRO PALM</text>
+                                <text x="50" y="87" fill="#1e293b" font-size="6.5" font-weight="black" text-anchor="middle" font-family="sans-serif">HUMIC-VITAL</text>
+                                <text x="50" y="94" fill="#059669" font-size="4.5" font-weight="bold" text-anchor="middle" font-family="sans-serif">ORGANIK BOOSTER</text>
+                                <rect x="42" y="99" width="16" height="6" rx="2" fill="#059669" />
+                                <text x="50" y="104" fill="#ffffff" font-size="4.5" font-weight="bold" text-anchor="middle" font-family="sans-serif">10 KG</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-lg font-bold text-brand-950">AgroPalm™ HUMIC-VITAL</h3>
+                            <p class="text-xs text-brand-700 mb-3 font-semibold">Tipe: Ember Industrial Plastik (10 Kg)</p>
+                            <p class="text-earth-800/80 text-sm leading-relaxed">Asam humat konsentrat aktif tinggi untuk merehabilitasi serta mengikat zat hara di tanah bekas galian tambang Babel.</p>
+                        </div>
+                        <div class="pt-4 border-t border-brand-100 flex items-center justify-between">
+                            <div class="text-left">
+                                <span class="block text-[10px] text-brand-700 font-semibold">Harga Rata-Rata Babel</span>
+                                <span class="text-sm font-extrabold text-brand-950">Rp 190.000 <span class="text-[10px] text-earth-800/60 font-normal">/ Ember</span></span>
+                            </div>
+                            <a href="#kontak" onclick="setProductInterest('AgroPalm™ HUMIC-VITAL')" class="bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors shadow-sm">Tanya Agen</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5: AgroPalm™ NPK-GOLD 13-8-27 (NPK Premium) -->
+                <div class="product-item-card pupuk-item product-card bg-stone-50/50 rounded-3xl overflow-hidden border border-brand-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all duration-300">
+                    <div class="p-6 bg-gradient-to-br from-indigo-500/5 to-purple-500/5 flex justify-center items-center h-64 relative overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-indigo-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">NPK Premium</span>
+                        
+                        <!-- 3D Sack Vector Illustration (Indigo-Blue-Gold) -->
+                        <div class="product-image transition-transform duration-300">
+                            <svg class="w-36 h-48 drop-shadow-xl" viewBox="0 0 120 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="gBagNPK" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#4f46e5"/><stop offset="100%" stop-color="#1e1b4b"/>
+                                    </linearGradient>
+                                    <clipPath id="bagClip3"><path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z"/></clipPath>
+                                </defs>
+                                <ellipse cx="60" cy="141" rx="30" ry="4" fill="#000" fill-opacity="0.4" />
+                                <path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z" fill="url(#gBagNPK)" stroke="#6366f1" stroke-width="1.5"/>
+                                <g clip-path="url(#bagClip3)">
+                                    <path d="M15 24 C 40 29, 80 29, 105 24 L 105 34 C 80 39, 40 39, 15 34 Z" fill="#818cf8"/>
+                                    <path d="M15 24 C 40 29, 80 29, 105 24" stroke="#ffffff" stroke-dasharray="2,2"/>
+                                    <rect x="28" y="48" width="64" height="66" rx="4" fill="#ffffff" stroke="#6366f1" stroke-width="1.5" />
+                                    <rect x="28" y="48" width="64" height="15" fill="#1e1b4b"/>
+                                    <text x="60" y="58" fill="#ffffff" font-size="7" font-weight="900" text-anchor="middle" font-family="sans-serif">AGRO PALM</text>
+                                    <circle cx="60" cy="74" r="8" fill="#4f46e5"/>
+                                    <path d="M57 74 L60 71 L63 74 L60 77 Z" fill="#ffffff"/>
+                                    <rect x="34" y="93" width="52" height="11" rx="1.5" fill="#eab308" />
+                                    <text x="60" y="101" fill="#1e1b4b" font-size="6" font-weight="black" text-anchor="middle" font-family="sans-serif">NPK-GOLD™</text>
+                                    <text x="60" y="111" fill="#4f46e5" font-size="4" font-weight="extrabold" text-anchor="middle" font-family="sans-serif">FORMULA 13-8-27</text>
+                                    <rect x="48" y="122" width="24" height="8" rx="3" fill="#1e293b" />
+                                    <text x="60" y="128" fill="#ffffff" font-size="4" font-weight="bold" text-anchor="middle" font-family="sans-serif">50 KG</text>
+                                </g>
+                                <path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z" fill="url(#pouchShade)" pointer-events="none" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-lg font-bold text-brand-950">AgroPalm™ NPK-GOLD</h3>
+                            <p class="text-xs text-brand-700 mb-3 font-semibold">Tipe: Karung Tenun Laminasi Glos (50kg)</p>
+                            <p class="text-earth-800/80 text-sm leading-relaxed">Sinergi hara makro seimbang yang menunjang stabilitas struktur pelepah dan buah.</p>
+                        </div>
+                        <div class="pt-4 border-t border-brand-100 flex items-center justify-between">
+                            <div class="text-left">
+                                <span class="block text-[10px] text-brand-700 font-semibold">Harga Rata-Rata Babel</span>
+                                <span class="text-sm font-extrabold text-brand-950">Rp 595.000 <span class="text-[10px] text-earth-800/60 font-normal">/ Sak</span></span>
+                            </div>
+                            <a href="#kontak" onclick="setProductInterest('AgroPalm™ NPK-GOLD')" class="bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors shadow-sm">Tanya Agen</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6: AgroPalm™ PEAT-FORCE (Khusus Lahan Gambut) -->
+                <div class="product-item-card pupuk-item product-card bg-stone-50/50 rounded-3xl overflow-hidden border border-brand-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all duration-300">
+                    <div class="p-6 bg-gradient-to-br from-amber-800/5 to-amber-950/5 flex justify-center items-center h-64 relative overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-amber-800 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Khusus Gambut</span>
+                        
+                        <!-- 3D Sack Vector Illustration (Cokelat-Gold) -->
+                        <div class="product-image transition-transform duration-300">
+                            <svg class="w-36 h-48 drop-shadow-xl" viewBox="0 0 120 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="gBagBrown" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#78350f"/><stop offset="100%" stop-color="#451a03"/>
+                                    </linearGradient>
+                                    <clipPath id="bagClip4"><path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z"/></clipPath>
+                                </defs>
+                                <ellipse cx="60" cy="141" rx="30" ry="4" fill="#000" fill-opacity="0.4" />
+                                <path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z" fill="url(#gBagBrown)" stroke="#b45309" stroke-width="1.5"/>
+                                <g clip-path="url(#bagClip4)">
+                                    <path d="M15 24 C 40 29, 80 29, 105 24 L 105 34 C 80 39, 40 39, 15 34 Z" fill="#d97706"/>
+                                    <path d="M15 24 C 40 29, 80 29, 105 24" stroke="#ffffff" stroke-dasharray="2,2"/>
+                                    <rect x="28" y="48" width="64" height="66" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.5" />
+                                    <rect x="28" y="48" width="64" height="15" fill="#451a03"/>
+                                    <text x="60" y="58" fill="#ffffff" font-size="7" font-weight="900" text-anchor="middle" font-family="sans-serif">AGRO PALM</text>
+                                    <circle cx="60" cy="74" r="8" fill="#d97706"/>
+                                    <path d="M57 74 L60 71 L63 74 L60 77 Z" fill="#ffffff"/>
+                                    <rect x="34" y="93" width="52" height="11" rx="1.5" fill="#78350f" />
+                                    <text x="60" y="101" fill="#ffffff" font-size="6" font-weight="black" text-anchor="middle" font-family="sans-serif">PEAT-FORCE™</text>
+                                    <text x="60" y="111" fill="#b45309" font-size="3.5" font-weight="extrabold" text-anchor="middle" font-family="sans-serif">KHUSUS LAHAN GAMBUT</text>
+                                    <rect x="48" y="122" width="24" height="8" rx="3" fill="#1e293b" />
+                                    <text x="60" y="128" fill="#ffffff" font-size="4" font-weight="bold" text-anchor="middle" font-family="sans-serif">50 KG</text>
+                                </g>
+                                <path d="M22 25 C32 21, 88 21, 98 25 C100 65, 94 125, 92 135 C70 141, 50 141, 28 135 C26 125, 20 65, 22 25 Z" fill="url(#pouchShade)" pointer-events="none" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-lg font-bold text-brand-950">AgroPalm™ PEAT-FORCE</h3>
+                            <p class="text-xs text-brand-700 mb-3 font-semibold">Tipe: Karung Tenun Laminasi Glos (50kg)</p>
+                            <p class="text-earth-800/80 text-sm leading-relaxed">Kaya hara mikro Cu (Tembaga) & Zn (Seng). Khusus menstabilkan tanaman sawit di tanah gambut masam.</p>
+                        </div>
+                        <div class="pt-4 border-t border-brand-100 flex items-center justify-between">
+                            <div class="text-left">
+                                <span class="block text-[10px] text-brand-700 font-semibold">Harga Rata-Rata Babel</span>
+                                <span class="text-sm font-extrabold text-brand-950">Rp 485.000 <span class="text-[10px] text-earth-800/60 font-normal">/ Sak</span></span>
+                            </div>
+                            <a href="#kontak" onclick="setProductInterest('AgroPalm™ PEAT-FORCE')" class="bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors shadow-sm">Tanya Agen</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7: AgroPalm™ HERBI-GLYPH 480SL -->
+                <div class="product-item-card herbisida-item product-card bg-stone-50/50 rounded-3xl overflow-hidden border border-brand-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all duration-300">
+                    <div class="p-6 bg-gradient-to-br from-red-500/5 to-amber-500/5 flex justify-center items-center h-56 relative overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-red-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Herbisida Sistemik</span>
+                        
+                        <!-- 3D Glossy Red/Yellow Pesticide Jerigen Vector Illustration -->
+                        <div class="product-image transition-transform duration-300">
+                            <svg class="w-28 h-44 drop-shadow-xl" viewBox="0 0 100 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="gHerbiRed" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#dc2626"/><stop offset="100%" stop-color="#991b1b"/>
+                                    </linearGradient>
+                                </defs>
+                                <ellipse cx="50" cy="122" rx="22" ry="3" fill="#000" fill-opacity="0.3" />
+                                <rect x="35" y="10" width="30" height="8" rx="2" fill="#eab308" />
+                                <rect x="42" y="18" width="16" height="10" fill="#fef08a" />
+                                <path d="M30 40 H70" stroke="#991b1b" stroke-width="6" stroke-linecap="round"/>
+                                <path d="M25 35 C25 35, 50 34, 75 35 C80 35, 84 40, 84 46 L 80 116 C80 120, 76 122, 70 122 L 30 122 C24 122, 20 120, 20 116 L 16 46 C16 40, 20 35, 25 35 Z" fill="url(#gHerbiRed)" stroke="#7f1d1d" stroke-width="2"/>
+                                <rect x="25" y="58" width="50" height="48" rx="2" fill="#ffffff" />
+                                <rect x="25" y="58" width="50" height="12" fill="#dc2626" />
+                                <text x="50" y="66" fill="#ffffff" font-size="4.5" font-weight="900" text-anchor="middle" font-family="sans-serif">AGRO PALM</text>
+                                <text x="50" y="82" fill="#991b1b" font-size="6.5" font-weight="black" text-anchor="middle" font-family="sans-serif">HERBI-GLYPH</text>
+                                <text x="50" y="90" fill="#dc2626" font-size="4.5" font-weight="bold" text-anchor="middle" font-family="sans-serif">SISTEMIK 480SL</text>
+                                <rect x="42" y="96" width="16" height="6" rx="2" fill="#eab308" />
+                                <text x="50" y="101" fill="#1e293b" font-size="3.5" font-weight="bold" text-anchor="middle" font-family="sans-serif">5 LITER</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-base font-bold text-brand-950">AgroPalm™ HERBI-GLYPH</h3>
+                            <p class="text-[11px] text-brand-700 mb-2 font-semibold">Tipe: Jerigen Bahan Kimia Tebal (5 Liter)</p>
+                            <p class="text-earth-800/80 text-xs leading-relaxed">Herbisida sistemik purna tumbuh untuk membasmi tuntas rumput ilalang tebal & anak kayu di piringan sawit.</p>
+                        </div>
+                        <div class="pt-3 border-t border-brand-100 flex items-center justify-between">
+                            <div class="text-left">
+                                <span class="block text-[9px] text-brand-700 font-semibold">Harga Babel</span>
+                                <span class="text-xs font-extrabold text-brand-950">Rp 380.000 <span class="text-[10px] text-slate-500 font-normal">/ Jerigen</span></span>
+                            </div>
+                            <a href="#kontak" onclick="setProductInterest('AgroPalm™ HERBI-GLYPH')" class="bg-brand-600 hover:bg-brand-700 text-white text-[10px] font-bold px-3 py-2 rounded-xl transition-colors shadow-sm">Tanya Agen</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8: AgroPalm™ WEED-OUT 200AS -->
+                <div class="product-item-card herbisida-item product-card bg-stone-50/50 rounded-3xl overflow-hidden border border-brand-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all duration-300">
+                    <div class="p-6 bg-gradient-to-br from-blue-500/5 to-cyan-500/5 flex justify-center items-center h-56 relative overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-blue-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Herbisida Kontak</span>
+                        
+                        <!-- 3D Glossy White/Blue Pesticide Jerigen Vector Illustration -->
+                        <div class="product-image transition-transform duration-300">
+                            <svg class="w-28 h-44 drop-shadow-xl" viewBox="0 0 100 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="gHerbiWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#cbd5e1"/>
+                                    </linearGradient>
+                                </defs>
+                                <ellipse cx="50" cy="122" rx="22" ry="3" fill="#000" fill-opacity="0.3" />
+                                <rect x="35" y="10" width="30" height="8" rx="2" fill="#1e3a8a" />
+                                <rect x="42" y="18" width="16" height="10" fill="#93c5fd" />
+                                <path d="M30 40 H70" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+                                <path d="M25 35 C25 35, 50 34, 75 35 C80 35, 84 40, 84 46 L 80 116 C80 120, 76 122, 70 122 L 30 122 C24 122, 20 120, 20 116 L 16 46 C16 40, 20 35, 25 35 Z" fill="url(#gHerbiWhite)" stroke="#94a3b8" stroke-width="2"/>
+                                <rect x="25" y="58" width="50" height="48" rx="2" fill="#ffffff" />
+                                <rect x="25" y="58" width="50" height="12" fill="#1e3a8a" />
+                                <text x="50" y="66" fill="#ffffff" font-size="4.5" font-weight="900" text-anchor="middle" font-family="sans-serif">AGRO PALM</text>
+                                <text x="50" y="82" fill="#1e3a8a" font-size="6.5" font-weight="black" text-anchor="middle" font-family="sans-serif">WEED-OUT</text>
+                                <text x="50" y="90" fill="#3b82f6" font-size="4.5" font-weight="bold" text-anchor="middle" font-family="sans-serif">KONTAK 200AS</text>
+                                <rect x="42" y="96" width="16" height="6" rx="2" fill="#1e3a8a" />
+                                <text x="50" y="101" fill="#ffffff" font-size="3.5" font-weight="bold" text-anchor="middle" font-family="sans-serif">5 LITER</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-base font-bold text-brand-950">AgroPalm™ WEED-OUT</h3>
+                            <p class="text-[11px] text-brand-700 mb-2 font-semibold">Tipe: Jerigen HDPE Segel (5 Liter)</p>
+                            <p class="text-earth-800/80 text-xs leading-relaxed">Herbisida kontak yang membakar cepat rumput liar tebal, langsung kering dalam waktu 24 jam setelah aplikasi.</p>
+                        </div>
+                        <div class="pt-3 border-t border-brand-100 flex items-center justify-between">
+                            <div class="text-left">
+                                <span class="block text-[9px] text-brand-700 font-semibold">Harga Babel</span>
+                                <span class="text-xs font-extrabold text-brand-950">Rp 290.000 <span class="text-[10px] text-slate-500 font-normal">/ Jerigen</span></span>
+                            </div>
+                            <a href="#kontak" onclick="setProductInterest('AgroPalm™ WEED-OUT')" class="bg-brand-600 hover:bg-brand-700 text-white text-[10px] font-bold px-3 py-2 rounded-xl transition-colors shadow-sm">Tanya Agen</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9: AgroPalm™ GANOSHIELD (Trichoderma) -->
+                <div class="product-item-card proteksi-item product-card bg-stone-50/50 rounded-3xl overflow-hidden border border-brand-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all duration-300">
+                    <div class="p-6 bg-gradient-to-br from-purple-500/5 to-indigo-500/5 flex justify-center items-center h-56 relative overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-purple-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Proteksi Jamur</span>
+                        
+                        <!-- 3D Tub Vector Illustration for Ganosield -->
+                        <div class="product-image transition-transform duration-300">
+                            <svg class="w-32 h-44 drop-shadow-xl" viewBox="0 0 100 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="gGano" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#4c1d95"/>
+                                    </linearGradient>
+                                </defs>
+                                <ellipse cx="50" cy="120" rx="25" ry="3.5" fill="#000" fill-opacity="0.4" />
+                                <ellipse cx="50" cy="45" rx="32" ry="5.5" fill="#a78bfa" stroke="#4c1d95" stroke-width="1.5"/>
+                                <path d="M19 46 L 27 114 C27 118, 32 121, 38 121 L 62 121 C68 121, 73 118, 73 114 L 81 46 Z" fill="url(#gGano)" stroke="#4c1d95" stroke-width="1.5"/>
+                                <ellipse cx="50" cy="47" rx="31" ry="4.5" fill="#6d28d9"/>
+                                <rect x="25" y="65" width="50" height="42" rx="1.5" fill="#ffffff" />
+                                <rect x="25" y="65" width="50" height="12" fill="#4c1d95" />
+                                <text x="50" y="73" fill="#ffffff" font-size="4.5" font-weight="900" text-anchor="middle" font-family="sans-serif">AGRO PALM</text>
+                                <text x="50" y="87" fill="#4c1d95" font-size="6.5" font-weight="black" text-anchor="middle" font-family="sans-serif">GANOSHIELD</text>
+                                <text x="50" y="94" fill="#7c3aed" font-size="4.5" font-weight="bold" text-anchor="middle" font-family="sans-serif">TRICHODERMA</text>
+                                <rect x="42" y="99" width="16" height="6" rx="2" fill="#7c3aed" />
+                                <text x="50" y="104" fill="#ffffff" font-size="4.5" font-weight="bold" text-anchor="middle" font-family="sans-serif">1 KG</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-base font-bold text-brand-950">AgroPalm™ GANOSHIELD</h3>
+                            <p class="text-[11px] text-brand-700 mb-2 font-semibold">Tipe: Ember Proteksi Kedap (1 Kg)</p>
+                            <p class="text-earth-800/80 text-xs leading-relaxed">Fungisida hayati berbasis jamur Trichoderma harzianum konsentrasi tinggi guna membasmi jamur patogen akar.</p>
+                        </div>
+                        <div class="pt-3 border-t border-brand-100 flex items-center justify-between">
+                            <div class="text-left">
+                                <span class="block text-[9px] text-brand-700 font-semibold">Harga Babel</span>
+                                <span class="text-xs font-extrabold text-brand-950">Rp 195.000 <span class="text-[10px] text-slate-500 font-normal">/ Ember</span></span>
+                            </div>
+                            <a href="#kontak" onclick="setProductInterest('AgroPalm™ GANOSHIELD')" class="bg-brand-600 hover:bg-brand-700 text-white text-[10px] font-bold px-3 py-2 rounded-xl transition-colors shadow-sm">Tanya Agen</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 10: AgroPalm™ PROTECT-MAX (Busuk Pucuk) -->
+                <div class="product-item-card proteksi-item product-card bg-stone-50/50 rounded-3xl overflow-hidden border border-brand-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all duration-300">
+                    <div class="p-6 bg-gradient-to-br from-amber-500/5 to-red-500/5 flex justify-center items-center h-56 relative overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-amber-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Antisep & Proteksi</span>
+                        
+                        <!-- 3D Bottle Vector Illustration for Protect-Max -->
+                        <div class="product-image transition-transform duration-300">
+                            <svg class="w-28 h-44 drop-shadow-xl" viewBox="0 0 100 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="gProtect" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#b45309"/><stop offset="100%" stop-color="#78350f"/>
+                                    </linearGradient>
+                                </defs>
+                                <ellipse cx="50" cy="122" rx="22" ry="3" fill="#000" fill-opacity="0.3" />
+                                <rect x="38" y="12" width="24" height="10" rx="1" fill="#1e293b" />
+                                <rect x="43" y="22" width="14" height="8" fill="#e2e8f0" />
+                                <path d="M28 35 C28 35, 50 34, 72 35 C77 35, 81 40, 81 46 L 77 116 C77 120, 73 122, 67 122 L 33 122 C27 122, 23 120, 23 116 L 19 46 C23 40, 25 35, 28 35 Z" fill="url(#gProtect)" stroke="#78350f" stroke-width="2"/>
+                                <rect x="25" y="58" width="50" height="48" rx="2" fill="#ffffff" />
+                                <rect x="25" y="58" width="50" height="12" fill="#78350f" />
+                                <text x="50" y="66" fill="#ffffff" font-size="5" font-weight="900" text-anchor="middle" font-family="sans-serif">AGRO PALM</text>
+                                <text x="50" y="82" fill="#78350f" font-size="6.5" font-weight="black" text-anchor="middle" font-family="sans-serif">PROTECT-MAX</text>
+                                <text x="50" y="90" fill="#b45309" font-size="4" font-weight="bold" text-anchor="middle" font-family="sans-serif">ANTISEPTIK SYSTEMIC</text>
+                                <rect x="42" y="96" width="16" height="6" rx="2" fill="#1e293b" />
+                                <text x="50" y="101" fill="#ffffff" font-size="3.5" font-weight="bold" text-anchor="middle" font-family="sans-serif">1 LITER</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-base font-bold text-brand-950">AgroPalm™ PROTECT-MAX</h3>
+                            <p class="text-xs text-brand-700 mb-3 font-semibold">Tipe: Botol Semprot Rapat (1 Liter)</p>
+                            <p class="text-earth-800/80 text-sm leading-relaxed">Antisep ganda sistemik menghentikan pembusukan bakteri pucuk & membunuh ulat kumbang tanduk.</p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <div class="text-left">
+                                <span class="block text-[9px] text-brand-700 font-semibold">Harga Babel</span>
+                                <span class="text-xs font-extrabold text-brand-950">Rp 220.000 <span class="text-[10px] text-slate-500 font-normal">/ Botol</span></span>
+                            </div>
+                            <a href="#kontak" onclick="setProductInterest('AgroPalm™ PROTECT-MAX')" class="bg-brand-600 hover:bg-brand-700 text-white text-[10px] font-bold px-3 py-2 rounded-xl transition-colors shadow-sm">Tanya Agen</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Menu Deteksi & Solusi Penyakit (Jamur Ganoderma & Busuk Pucuk) -->
+    <section id="masalah-solusi" class="py-16 bg-brand-50/30 border-t border-b border-brand-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-red-600 font-extrabold text-xs tracking-wider uppercase block mb-1">PROTEKSI KEBUN ANDA</span>
+                <h2 class="text-3xl font-extrabold text-brand-950">Panduan Deteksi Penyakit & Solusi AgroPalm™</h2>
+                <p class="text-gray-600 mt-2">Klik tombol masalah di bawah untuk melihat gejala klinis dan langkah penyelamatan kelapa sawit Anda.</p>
+            </div>
+
+            <!-- Tab Buttons Masalah -->
+            <div class="flex flex-col sm:flex-row justify-center gap-4 mb-8">
+                <button onclick="pilihMasalah('ganoderma')" id="btn-ganoderma" class="masalah-tab-btn flex items-center justify-center gap-3 px-6 py-4 rounded-2xl font-bold text-sm transition-all border-2 border-red-600 bg-red-600 text-white shadow-md">
+                    <i data-lucide="biohazard" class="w-5 h-5"></i>
+                    Jamur Ganoderma (Busuk Pangkal Batang)
+                </button>
+                <button onclick="pilihMasalah('busukpucuk')" id="btn-busukpucuk" class="masalah-tab-btn flex items-center justify-center gap-3 px-6 py-4 rounded-2xl font-bold text-sm transition-all border-2 border-gray-300 bg-white text-gray-700 hover:border-red-500">
+                    <i data-lucide="skull" class="w-5 h-5"></i>
+                    Penyakit Busuk Pucuk (Spear Rot)
+                </button>
+            </div>
+
+            <!-- Detail Box Masalah 1: Ganoderma -->
+            <div id="box-ganoderma" class="masalah-box bg-white border border-red-200 rounded-3xl p-6 sm:p-8 shadow-sm">
+                <div class="flex flex-col md:flex-row gap-6 items-start">
+                    <div class="flex-1 space-y-4">
+                        <div class="flex items-center gap-2 text-red-700 font-bold">
+                            <span class="w-2 h-2 rounded-full bg-red-600 animate-ping"></span>
+                            Ancaman Nomor 1 Perkebunan Sawit Babel
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-brand-950">Jamur Ganoderma Boninense</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Ganoderma menyerang jaringan pembuluh angkut di pangkal batang sawit. Penyakit ini menular lewat kontak akar tanah masam dan dapat menumbangkan pohon dalam sekejap.</p>
+                        
+                        <div class="bg-red-50 border-l-4 border-red-500 p-4 rounded-r-xl">
+                            <h4 class="font-bold text-red-950 text-sm mb-1">Ciri & Gejala di Lapangan:</h4>
+                            <ul class="text-xs text-red-900 space-y-1 list-disc list-inside">
+                                <li>Daun tombak (muda) tidak membuka lebih dari 2-3 pelepah secara bersamaan.</li>
+                                <li>Pelepah bawah layu, menguning, patah menggantung di batang.</li>
+                                <li>Muncul badan buah jamur menyerupai kipas/kerang keras di dasar batang bawah.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-80 bg-brand-50 border border-brand-200 rounded-2xl p-5 space-y-4">
+                        <span class="text-xs font-bold text-brand-700 uppercase tracking-widest block">Rekomendasi Penyelamatan:</span>
+                        <div class="font-bold text-sm text-brand-950">AgroPalm™ GANOSHIELD</div>
+                        <p class="text-xs text-gray-600">Fungisida hayati berbasis konsentrat tinggi agen antagonis untuk menghancurkan miselium jamur Ganoderma dari dalam tanah.</p>
+                        <div class="text-xs font-bold text-gray-700">Dosis: 200g / Batang (Tabur lubang tanam/sekeliling piringan)</div>
+                        <a href="https://wa.me/6281234567890?text=Halo%20AgroPalm%20Babel%2C%20saya%20butuh%20solusi%20untuk%20menangani%20Jamur%20Ganoderma" target="_blank" class="block text-center bg-red-600 text-white font-bold py-2.5 rounded-xl text-xs hover:bg-red-700">Konsultasi Darurat Ganoderma</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detail Box Masalah 2: Busuk Pucuk -->
+            <div id="box-busukpucuk" class="masalah-box hidden bg-white border border-amber-200 rounded-3xl p-6 sm:p-8 shadow-sm">
+                <div class="flex flex-col md:flex-row gap-6 items-start">
+                    <div class="flex-1 space-y-4">
+                        <div class="flex items-center gap-2 text-amber-700 font-bold">
+                            <span class="w-2 h-2 rounded-full bg-amber-500 animate-ping"></span>
+                            Disebabkan Bakteri & Serangan Hama Kumbang Tanduk
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-brand-950">Busuk Pucuk Sawit (Spear Rot / Phytophthora)</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Infeksi jamur sekunder dan bakteri pada jaringan titik tumbuh pupus muda sawit. Sering terjadi pasca-luka mekanis akibat gigitan kumbang Oryctes atau kelembaban udara yang terlalu pekat.</p>
+                        
+                        <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-xl">
+                            <h4 class="font-bold text-amber-950 text-sm mb-1">Ciri & Gejala di Lapangan:</h4>
+                            <ul class="text-xs text-amber-900 space-y-1 list-disc list-inside">
+                                <li>Pelepah paling muda (pupus tengah) membusuk, berwarna coklat kehitaman, dan mengeluarkan bau menyengat.</li>
+                                <li>Saat ditarik, daun pupus muda sangat mudah lepas dan rapuh.</li>
+                                <li>Apabila dibiarkan, titik tumbuh mati total dan pohon sawit akan mati mengering tegak.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-80 bg-brand-50 border border-brand-200 rounded-2xl p-5 space-y-4">
+                        <span class="text-xs font-bold text-brand-700 uppercase tracking-widest block">Rekomendasi Penyelamatan:</span>
+                        <div class="font-bold text-sm text-brand-950">AgroPalm™ PROTECT-MAX</div>
+                        <p class="text-xs text-gray-600">Perlindungan ganda untuk membunuh larva kumbang perusak sekaligus menghentikan pembusukan bakteri meristem pucuk.</p>
+                        <div class="text-xs font-bold text-gray-700">Cara Pakai: Dikocorkan/Disemprot langsung pada mangkok titik tumbuh pelepah atas.</div>
+                        <a href="https://wa.me/628123456789?text=Halo%20AgroPalm%20Babel%2C%20saya%20butuh%20solusi%20untuk%20menangani%20Penyakit%20Busuk%20Pucuk" target="_blank" class="block text-center bg-amber-600 text-white font-bold py-2.5 rounded-xl text-xs hover:bg-amber-700">Konsultasi Penyelamatan Pucuk</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Kalkulator Jadwal & Dosis Per Batang Tahunan (Rotasi Pemupukan) -->
+    <section id="kalkulator" class="py-20 bg-earth-100/50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-[32px] shadow-xl overflow-hidden border border-brand-100">
+                <div class="bg-gradient-to-r from-brand-900 to-brand-950 text-white p-8 sm:p-10 text-center relative">
+                    <h2 class="text-2xl sm:text-3xl font-bold mb-2">Asisten Jadwal Pemupukan Tahunan Babel</h2>
+                    <p class="text-brand-200 text-sm sm:text-base">Generasi kalender pemupukan terjadwal lengkap dengan takaran dosis per batang dan total biaya</p>
+                </div>
+                
+                <div class="p-8 sm:p-10 space-y-8">
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <!-- Input Luas Lahan -->
+                        <div>
+                            <label class="block text-sm font-semibold text-earth-800 mb-2">Luas Lahan (Hektar)</label>
+                            <div class="relative rounded-xl shadow-sm">
+                                <input type="number" id="input-hektar" value="1" min="0.1" step="0.1" class="block w-full rounded-xl border border-brand-100 pl-4 pr-12 py-3 focus:border-brand-500 focus:ring-brand-500 focus:outline-none bg-stone-50" placeholder="Contoh: 2">
+                                <div class="absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none text-earth-800/60 font-medium">
+                                    Ha
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Input Umur Sawit -->
+                        <div>
+                            <label class="block text-sm font-semibold text-earth-800 mb-2">Usia Tanaman Sawit</label>
+                            <select id="input-usia" class="block w-full rounded-xl border border-brand-100 px-4 py-3 focus:border-brand-500 focus:ring-brand-500 focus:outline-none bg-stone-50">
+                                <option value="tbm1">0 - 1 Tahun (TBM 1)</option>
+                                <option value="tbm2">2 - 3 Tahun (TBM 2)</option>
+                                <option value="tm-muda">4 - 7 Tahun (TM Muda)</option>
+                                <option value="tm-prima" selected>8 - 15 Tahun (TM Prima)</option>
+                                <option value="tm-tua">> 15 Tahun (TM Tua)</option>
+                            </select>
+                        </div>
+
+                        <!-- Input Jenis Lahan -->
+                        <div>
+                            <label class="block text-sm font-semibold text-earth-800 mb-2">Jenis Lahan Perkebunan</label>
+                            <select id="input-lahan" class="block w-full rounded-xl border border-brand-100 px-4 py-3 focus:border-brand-500 focus:ring-brand-500 focus:outline-none bg-stone-50">
+                                <option value="mineral" selected>Tanah Liat Masam Babel</option>
+                                <option value="pasir">Lahan Pasir Bekas Tambang</option>
+                                <option value="gambut">Lahan Gambut Masam</option>
+                            </select>
+                        </div>
+
+                        <!-- Input Fokus Kebutuhan -->
+                        <div>
+                            <label class="block text-sm font-semibold text-earth-800 mb-2">Fokus Perawatan</label>
+                            <select id="input-fokus" class="block w-full rounded-xl border-brand-100 px-4 py-3 focus:border-brand-500 focus:ring-brand-500 focus:outline-none bg-stone-50">
+                                <option value="pupuk-saja" selected>Hanya Pemupukan</option>
+                                <option value="herbisida-saja">Hanya Herbisida (Gulma)</option>
+                                <option value="kombinasi">Pemupukan + Herbisida</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Kerapatan Tanaman default -->
+                    <div class="bg-stone-50 p-4 rounded-2xl border border-brand-100 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
+                        <div>
+                            <span class="block text-sm font-bold text-brand-950">Kerapatan Rata-Rata Pohon</span>
+                            <span class="text-xs text-earth-800/60">Estimasi standar populasi sawit per hektar</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <input type="number" id="input-populasi" value="136" class="w-20 text-center border border-brand-100 rounded-xl p-1.5 focus:outline-none focus:ring-1 focus:ring-brand-500 bg-white">
+                            <span class="text-sm font-semibold text-earth-800">Pohon / Ha</span>
+                        </div>
+                    </div>
+
+                    <!-- Button Hitung -->
+                    <button type="button" onclick="hitungKebutuhan()" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-bold py-4 rounded-xl transition-colors shadow-lg shadow-brand-600/10 flex items-center justify-center gap-2">
+                        <i data-lucide="calendar" class="w-5 h-5"></i>
+                        Buat Jadwal Rekomendasi Pemupukan Pertahun
+                    </button>
+
+                    <!-- Dynamic Annual Fertilization Schedule Output -->
+                    <div id="hasil-kalkulator" class="hidden space-y-6">
+                        <div class="p-6 bg-brand-50/60 rounded-3xl border border-brand-100 space-y-4">
+                            <h4 class="text-lg font-bold text-brand-950 flex items-center gap-2">
+                                <i data-lucide="calendar" class="w-5 h-5 text-brand-700"></i>
+                                Kalender & Rekomendasi Pemupukan Kelapa Sawit (Pertahun)
+                            </h4>
+                            
+                            <!-- Summary Metadata -->
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                                <div class="bg-white p-4 rounded-2xl border border-brand-100 shadow-sm">
+                                    <span class="block text-xs text-earth-800/60 mb-1">Total Populasi Lahan</span>
+                                    <span id="res-total-pohon" class="block text-base font-bold text-brand-950">-</span>
+                                </div>
+                                <div class="bg-white p-4 rounded-2xl border border-brand-100 shadow-sm">
+                                    <span class="block text-xs text-earth-800/60 mb-1">Jenis Lahan & Usia</span>
+                                    <span id="res-lahan-usia" class="block text-xs font-bold text-brand-700 leading-tight">-</span>
+                                </div>
+                                <div class="bg-white p-4 rounded-2xl border border-brand-100 shadow-sm">
+                                    <span class="block text-xs text-earth-800/60 mb-1">Total Kebutuhan Setahun</span>
+                                    <span id="res-total-setahun" class="block text-base font-bold text-emerald-600">-</span>
+                                </div>
+                                <div class="bg-white p-4 rounded-2xl border border-brand-100 shadow-sm">
+                                    <span class="block text-xs text-earth-800/60 mb-1">Total Anggaran (Babel)</span>
+                                    <span id="res-total-biaya" class="block text-base font-bold text-amber-600">-</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Schedule Container -->
+                        <div class="space-y-4">
+                            <h5 class="text-md font-bold text-brand-900 px-1 flex items-center gap-2">
+                                <i data-lucide="clock" class="w-4 h-4 text-brand-600"></i>
+                                Jadwal Aplikasi Rotasi Bulanan
+                            </h5>
+                            
+                            <div id="timeline-container" class="grid gap-6">
+                                <!-- Dynamic JS injection of fertilization rows goes here -->
+                            </div>
+                        </div>
+
+                        <!-- Direct WhatsApp Order CTA -->
+                        <div class="p-6 bg-white rounded-3xl border border-brand-100 flex flex-col sm:flex-row justify-between items-center gap-4 shadow-md">
+                            <div class="text-center sm:text-left">
+                                <span class="block text-xs text-earth-800/60">Sistem Jadwal Tahunan Selesai Dibuat</span>
+                                <span class="text-sm font-bold text-brand-950">Kirim jadwal agronomis rincian dosis ini ke WA Agen</span>
+                            </div>
+                            <button onclick="kirimWaKalkulator()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-4 rounded-2xl shadow-lg transition-all text-sm">
+                                <i data-lucide="send" class="w-4 h-4"></i>
+                                Pesan Sesuai Jadwal Ini via WA
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni / Bukti Sukses Section -->
+    <section id="testimoni" class="py-20 bg-amber-50/20 relative">
+        <div class="absolute top-0 left-0 right-0 h-20 bg-gradient-to-b from-white to-transparent"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-600 font-extrabold tracking-wider uppercase text-xs">TESTIMONI REGIONAL</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-950 tracking-tight">Kisah Sukses Petani Bangka Belitung</h2>
+                <p class="text-lg text-earth-800/80">Dengarkan penuturan para petani di Bangka dan Belitung yang berhasil mengembalikan kesuburan kebun sawit mereka bersama AgroPalm™.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testi 1 -->
+                <div class="bg-white p-8 rounded-3xl border border-brand-100 relative shadow-sm hover:shadow-md transition-all">
+                    <span class="text-6xl text-brand-200 absolute top-4 right-4 font-serif">“</span>
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-earth-800/80 text-sm mb-6 relative z-10 leading-relaxed">"Kebun sawit saya di Sungailiat berada di tanah pasir bekas galian. Awalnya buah trek bertahun-tahun. Setelah rutin memakai AgroPalm™ HUMIC-VITAL dan NPK-GOLD serta menyemprot HERBI-GLYPH pembasmi ilalang, piringan sawit bersih dan berat janjang langsung meningkat!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-brand-100 text-brand-800 font-extrabold rounded-full flex items-center justify-center text-xs">BP</div>
+                        <div>
+                            <h5 class="font-bold text-brand-950 text-sm">Bpk. Purnomo</h5>
+                            <p class="text-xs text-earth-800/60">Petani Sawit - Sungailiat, Bangka</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testi 2 -->
+                <div class="bg-white p-8 rounded-3xl border border-brand-100 relative shadow-sm hover:shadow-md transition-all">
+                    <span class="text-6xl text-brand-200 absolute top-4 right-4 font-serif">“</span>
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-earth-800/80 text-sm mb-6 relative z-10 leading-relaxed">"Sangat terbantu dengan stok gudang lokal AgroPalm™ di Pangkalpinang. Pesan herbisida sistemik sekalian pupuk booster langsung dikirim memakai armada truk, sangat menghemat ongkir pelabuhan."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-brand-100 text-brand-800 font-extrabold rounded-full flex items-center justify-center text-xs">HJ</div>
+                        <div>
+                            <h5 class="font-bold text-brand-950 text-sm">Haji Jailani</h5>
+                            <p class="text-xs text-earth-800/60">Pemilik Kebun - Muntok, Bangka Barat</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testi 3 -->
+                <div class="bg-white p-8 rounded-3xl border border-brand-100 relative shadow-sm hover:shadow-md transition-all">
+                    <span class="text-6xl text-brand-200 absolute top-4 right-4 font-serif">“</span>
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-earth-800/80 text-sm mb-6 relative z-10 leading-relaxed">"Herbisida WEED-OUT dari AgroPalm™ bener-bener membakar rumput tebal dalam sehari. Dikombinasikan dengan pupuk NPK-GOLD, tanaman kami aman dan asupan gizi buah terserap 100% tanpa gangguan gulma."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-brand-100 text-brand-800 font-extrabold rounded-full flex items-center justify-center text-xs">PT</div>
+                        <div>
+                            <h5 class="font-bold text-brand-950 text-sm">Bpk. Tedy</h5>
+                            <p class="text-xs text-earth-800/60">Pengelola Kebun - Tanjung Pandan, Belitung</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-600 font-extrabold tracking-wider uppercase text-xs">TANYA JAWAB</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-950 tracking-tight">Pertanyaan yang Sering Diajukan</h2>
+                <p class="text-lg text-earth-800/80">Temukan jawaban atas beberapa pertanyaan umum seputar variasi produk kami di Babel.</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-stone-50 rounded-2xl border border-brand-100 overflow-hidden shadow-sm">
+                    <button class="w-full text-left px-6 py-4 font-bold text-brand-950 flex justify-between items-center hover:bg-brand-50/50 focus:outline-none" onclick="toggleFaq(1)">
+                        <span>Apakah herbisida HERBI-GLYPH aman untuk tanah sawit jangka panjang?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-brand-700 transition-transform duration-200" id="faq-icon-1"></i>
+                    </button>
+                    <div class="hidden px-6 pb-5 pt-1 text-sm text-earth-800/80 leading-relaxed border-t border-brand-100 bg-white" id="faq-content-1">
+                        Ya, HERBI-GLYPH 480SL diformulasikan dengan bahan aditif yang cepat terurai oleh mikroba tanah setelah mengenai target gulma, sehingga tidak meninggalkan residu racun aktif merusak akar kelapa sawit Anda jika diaplikasikan sesuai dosis anjuran.
+                    </div>
+                </div>
+
+                <div class="bg-stone-50 rounded-2xl border border-brand-100 overflow-hidden shadow-sm">
+                    <button class="w-full text-left px-6 py-4 font-bold text-brand-950 flex justify-between items-center hover:bg-brand-50/50 focus:outline-none" onclick="toggleFaq(2)">
+                        <span>Bagaimana metode pengiriman untuk wilayah Pulau Belitung?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-brand-700 transition-transform duration-200" id="faq-icon-2"></i>
+                    </button>
+                    <div class="hidden px-6 pb-5 pt-1 text-sm text-earth-800/80 leading-relaxed border-t border-brand-100 bg-white" id="faq-content-2">
+                        Kami memiliki sub-distributor resmi di Tanjung Pandan, Belitung. Pengiriman herbisida dan pupuk AgroPalm™ partai kecil akan diantar langsung dari sub-distributor lokal, sedangkan pesanan skala perkebunan besar (>10 ton) akan dikirim langsung via jalur laut cargo domestik ke pelabuhan Belitung.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Formulir & Kontak Section -->
+    <section id="kontak" class="py-20 bg-gradient-to-b from-white via-brand-50/40 to-amber-50/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-stretch">
+                
+                <!-- Contact Info Column -->
+                <div class="lg:col-span-5 bg-gradient-to-br from-brand-950 to-brand-900 text-white rounded-[32px] p-8 sm:p-10 flex flex-col justify-between relative overflow-hidden shadow-xl">
+                    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:20px_20px]"></div>
+                    
+                    <div class="space-y-8 relative">
+                        <div class="space-y-3">
+                            <span class="text-gold-500 font-extrabold tracking-wider uppercase text-xs">PANGKALPINANG HEAD OFFICE</span>
+                            <h3 class="text-2xl sm:text-3xl font-bold">Layanan Konsultasi & Pengiriman Babel</h3>
+                            <p class="text-brand-100 text-sm leading-relaxed">Hubungi agen pemasaran regional Bangka Belitung kami untuk berkonsultasi mengenai produk AgroPalm™, mendapatkan jadwal survei kebun, atau meminta penawaran kontrak suplai rutin.</p>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4">
+                                <div class="p-2.5 bg-brand-900 rounded-xl text-brand-300">
+                                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <span class="block font-semibold text-white">Kantor & Gudang Distribusi</span>
+                                    <span class="text-sm text-brand-200 leading-relaxed">Jl. Ketapang Baru No. 45, Komplek Pergudangan Selindung, Pangkalpinang, Bangka Belitung</span>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="p-2.5 bg-brand-900 rounded-xl text-brand-300">
+                                    <i data-lucide="phone" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <span class="block font-semibold text-white">Kontak / WhatsApp (Babel)</span>
+                                    <span class="text-sm text-brand-200">+62 812-3456-7890</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-8 border-t border-brand-800 mt-8 relative z-10 text-xs text-brand-300 flex items-center gap-2">
+                        <i data-lucide="clock" class="w-4 h-4"></i>
+                        <span>Jam Operasional Agen Babel: Senin - Sabtu, 08:00 - 17:00 WIB</span>
+                    </div>
+                </div>
+
+                <!-- Contact Form Column -->
+                <div class="lg:col-span-7 bg-white border border-brand-100 rounded-[32px] p-8 sm:p-10 shadow-lg">
+                    <h3 class="text-2xl font-bold text-brand-950 mb-2">Ajukan Pertanyaan atau Pemesanan</h3>
+                    <p class="text-earth-800/60 text-sm mb-6">Isi formulir berikut, tim kami akan merespons pertanyaan Anda dalam waktu kurang dari 2 jam kerja.</p>
+
+                    <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-sm font-semibold text-earth-800 mb-1.5">Nama Lengkap Anda</label>
+                                <input type="text" id="form-name" required class="block w-full rounded-xl border border-brand-100 px-4 py-3 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 bg-stone-50" placeholder="Budi Santoso">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-earth-800 mb-1.5">Nomor WA / HP aktif</label>
+                                <input type="tel" id="form-phone" required class="block w-full rounded-xl border border-brand-100 px-4 py-3 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 bg-stone-50" placeholder="0812xxxxxxxx">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-sm font-semibold text-earth-800 mb-1.5">Kecamatan / Kabupaten di Babel</label>
+                                <input type="text" id="form-location" required class="block w-full rounded-xl border border-brand-100 px-4 py-3 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 bg-stone-50" placeholder="Sungailiat, Bangka">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-earth-800 mb-1.5">Produk yang Diminati</label>
+                                <select id="form-product" class="block w-full rounded-xl border border-brand-100 px-4 py-3 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 bg-stone-50">
+                                    <option value="Belum Tahu / Ingin Konsultasi">Belum Tahu / Ingin Konsultasi</option>
+                                    <option value="AgroPalm™ BOOSTER-MAX">AgroPalm™ BOOSTER-MAX (Pupuk TM) - Rp510rb/sak</option>
+                                    <option value="AgroPalm™ VEGE-GROW">AgroPalm™ VEGE-GROW (Pupuk TBM) - Rp445rb/sak</option>
+                                    <option value="AgroPalm™ FOLIAR-SHIELD">AgroPalm™ FOLIAR-SHIELD - Rp260rb/jerigen</option>
+                                    <option value="AgroPalm™ HUMIC-VITAL">AgroPalm™ HUMIC-VITAL (Pembenah) - Rp190rb/ember</option>
+                                    <option value="AgroPalm™ NPK-GOLD 13-8-27">AgroPalm™ NPK-GOLD 13-8-27 - Rp595rb/sak</option>
+                                    <option value="AgroPalm™ PEAT-FORCE">AgroPalm™ PEAT-FORCE - Rp485rb/sak</option>
+                                    <option value="AgroPalm™ HERBI-GLYPH 480SL">AgroPalm™ HERBI-GLYPH 480SL (Sistemik) - Rp380rb/5L</option>
+                                    <option value="AgroPalm™ WEED-OUT 200AS">AgroPalm™ WEED-OUT 200AS (Kontak) - Rp290rb/5L</option>
+                                    <option value="AgroPalm™ GANOSHIELD">AgroPalm™ GANOSHIELD (Trichoderma) - Rp195rb/ember</option>
+                                    <option value="AgroPalm™ PROTECT-MAX">AgroPalm™ PROTECT-MAX (Antisep) - Rp220rb/botol</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-earth-800 mb-1.5">Pesan Tambahan / Kondisi Kebun Anda</label>
+                            <textarea id="form-message" rows="4" class="block w-full rounded-xl border border-brand-100 px-4 py-3 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 bg-stone-50" placeholder="Tuliskan keluhan atau rincian pemesanan Anda di sini (misal: daun sawit kuning, tanah pasiran bekas tambang, dsb.)"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-bold py-4 rounded-xl transition-all shadow-lg shadow-brand-600/10 flex items-center justify-center gap-2">
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                            Kirim via WhatsApp
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-950 text-brand-200 pt-16 pb-8 border-t border-brand-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <!-- Col 1 -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2 text-white">
+                        <div class="p-2 bg-brand-600 rounded-xl">
+                            <i data-lucide="sprout" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight">Agro<span class="text-brand-500">Palm</span></span>
+                    </div>
+                    <p class="text-xs leading-relaxed text-brand-100/70">Penyedia solusi nutrisi, perlindungan gulma, dan penanganan penyakit Ganoderma/Busuk Pucuk perkebunan kelapa sawit di Kepulauan Bangka Belitung.</p>
+                </div>
+                <!-- Col 2 -->
+                <div class="space-y-3">
+                    <h5 class="text-white font-bold text-sm">Tautan Cepat</h5>
+                    <ul class="text-xs space-y-2 text-brand-100/70">
+                        <li><a href="#fitur" class="hover:text-white transition-colors">Keunggulan</a></li>
+                        <li><a href="#produk" class="hover:text-white transition-colors">Katalog & Harga Babel</a></li>
+                        <li><a href="#masalah-solusi" class="hover:text-white transition-colors">Permasalahan & Solusi</a></li>
+                        <li><a href="#kalkulator" class="hover:text-white transition-colors">Kalkulator Dosis</a></li>
+                        <li><a href="#testimoni" class="hover:text-white transition-colors">Testimoni Sukses</a></li>
+                    </ul>
+                </div>
+                <!-- Col 3 -->
+                <div class="space-y-3">
+                    <h5 class="text-white font-bold text-sm">Produk Resmi Babel</h5>
+                    <ul class="text-xs space-y-2 text-brand-100/70">
+                        <li>AgroPalm™ BOOSTER-MAX</li>
+                        <li>AgroPalm™ VEGE-GROW</li>
+                        <li>AgroPalm™ FOLIAR-SHIELD</li>
+                        <li>AgroPalm™ HUMIC-VITAL</li>
+                        <li>AgroPalm™ HERBI-GLYPH 480SL</li>
+                        <li>AgroPalm™ WEED-OUT 200AS</li>
+                    </ul>
+                </div>
+                <!-- Col 4 -->
+                <div class="space-y-3">
+                    <h5 class="text-white font-bold text-sm">Kepatuhan Hukum</h5>
+                    <p class="text-xs leading-relaxed text-brand-100/70">No. Izin Kementan RI: 02.04.2026.115<br>Teruji SNI Pupuk & Herbisida Indonesia.</p>
+                </div>
+            </div>
+
+            <div class="border-t border-brand-900 pt-8 text-center text-xs text-brand-300 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p>&copy; 2026 AgroPalm Bangka Belitung Regional. Semua Hak Cipta Dilindungi.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-white transition-colors">Kebijakan Privasi</a>
+                    <span>•</span>
+                    <a href="#" class="hover:text-white transition-colors">Syarat & Ketentuan</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Global variables for calculator state
+        let calculatedDetails = {
+            hektar: 1,
+            totalPohon: 136,
+            usiaLabel: "",
+            lahanLabel: "",
+            fokusLabel: "",
+            totalKebutuhanText: "",
+            perkiraanBiaya: 0,
+            formattedTimelineText: ""
+        };
+
+        // Initialize Lucide Icons safely
+        window.addEventListener('DOMContentLoaded', () => {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        if (mobileMenuBtn && mobileMenu && menuIcon) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                const isHidden = mobileMenu.classList.contains('hidden');
+                menuIcon.setAttribute('data-lucide', isHidden ? 'menu' : 'x');
+                if (typeof lucide !== 'undefined') {
+                    lucide.createIcons();
+                }
+            });
+        }
+
+        // FAQ Accordion
+        function toggleFaq(id) {
+            const content = document.getElementById(`faq-content-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+            
+            if (content && icon) {
+                content.classList.toggle('hidden');
+                const isClosed = content.classList.contains('hidden');
+                icon.style.transform = isClosed ? 'rotate(0deg)' : 'rotate(180deg)';
+            }
+        }
+
+        // Filter Katalog Produk
+        function filterKategori(kategori) {
+            const items = document.querySelectorAll('.product-item-card');
+            
+            // Reset classes for tab buttons
+            const tabs = ['btn-tab-semua', 'btn-tab-pupuk', 'btn-tab-herbisida', 'btn-tab-proteksi'];
+            tabs.forEach(tabId => {
+                const el = document.getElementById(tabId);
+                if (el) {
+                    el.className = "px-6 py-2.5 rounded-full font-bold text-sm bg-stone-100 text-earth-800 hover:bg-stone-200 transition-all";
+                }
+            });
+
+            // Set active class
+            const activeTab = document.getElementById('btn-tab-' + kategori);
+            if (activeTab) {
+                activeTab.className = "px-6 py-2.5 rounded-full font-bold text-sm bg-brand-600 text-white shadow-md shadow-brand-600/10 transition-all";
+            }
+
+            // Filter cards
+            items.forEach(item => {
+                if (kategori === 'semua') {
+                    item.classList.remove('hidden');
+                } else if (kategori === 'pupuk') {
+                    if (item.classList.contains('pupuk-item')) {
+                        item.classList.remove('hidden');
+                    } else {
+                        item.classList.add('hidden');
+                    }
+                } else if (kategori === 'herbisida') {
+                    if (item.classList.contains('herbisida-item')) {
+                        item.classList.remove('hidden');
+                    } else {
+                        item.classList.add('hidden');
+                    }
+                } else if (kategori === 'proteksi') {
+                    if (item.classList.contains('proteksi-item')) {
+                        item.classList.remove('hidden');
+                    } else {
+                        item.classList.add('hidden');
+                    }
+                }
+            });
+        }
+
+        // Logika Pengalihan Tab Masalah Jamur Baru
+        function pilihMasalah(idMasalah) {
+            const boxes = document.querySelectorAll('.masalah-box');
+            const tabs = document.querySelectorAll('.masalah-tab-btn');
+
+            boxes.forEach(box => box.classList.add('hidden'));
+            tabs.forEach(tab => {
+                tab.classList.remove('bg-red-600', 'text-white', 'border-red-600', 'border-red-500');
+                tab.classList.add('bg-white', 'text-gray-700', 'border-gray-300');
+            });
+
+            const boxTarget = document.getElementById(`box-${idMasalah}`);
+            const btnTarget = document.getElementById(`btn-${idMasalah}`);
+            
+            boxTarget.classList.remove('hidden');
+            if (idMasalah === 'ganoderma') {
+                btnTarget.classList.add('bg-red-600', 'text-white', 'border-red-600');
+            } else {
+                btnTarget.classList.add('bg-amber-600', 'text-white', 'border-amber-600');
+            }
+        }
+
+        // Kalkulator Kebutuhan Pupuk Cerdas Babel - Annual Schedule Structure (Rotasi Pemupukan)
+        function hitungKebutuhan() {
+            const hektarInput = document.getElementById('input-hektar');
+            const usiaSelect = document.getElementById('input-usia');
+            const lahanSelect = document.getElementById('input-lahan');
+            const populasiInput = document.getElementById('input-populasi');
+            const fokusSelect = document.getElementById('input-fokus');
+
+            if (!hektarInput || !usiaSelect || !lahanSelect || !populasiInput || !fokusSelect) {
+                return;
+            }
+
+            const hektar = parseFloat(hektarInput.value);
+            const usia = usiaSelect.value;
+            const lahan = lahanSelect.value;
+            const populasiStandard = parseInt(populasiInput.value) || 136;
+            const fokus = fokusSelect.value;
+            
+            if (isNaN(hektar) || hektar <= 0) {
+                alert("Harap masukkan luas lahan yang valid (minimal 0.1 Hektar).");
+                return;
+            }
+
+            const totalPohon = Math.round(hektar * populasiStandard);
+            const usiaLabel = usiaSelect.options[usiaSelect.selectedIndex].text;
+            const lahanLabel = lahanSelect.options[lahanSelect.selectedIndex].text;
+
+            // Define Rotations dynamically
+            let timeline = [];
+            let totalBiayaSetahun = 0;
+
+            // Standard doses for calculation
+            const isTBM = usia === 'tbm1' || usia === 'tbm2';
+
+            // ROTASI 1: Pembenahan Lahan (Awal Tahun: Bulan Jan - Feb)
+            if (fokus !== 'herbisida-saja') {
+                let dosisHumic = isTBM ? 0.2 : 0.5; // Kg per batang
+                if (lahan === 'pasir') dosisHumic = isTBM ? 0.3 : 0.8; // Lebih tinggi di lahan bekas tambang timah
+                const qtyHumic = Math.ceil((totalPohon * dosisHumic) / 10); // Ember 10 Kg
+                const biayaHumic = qtyHumic * 190000;
+                totalBiayaSetahun += biayaHumic;
+
+                timeline.push({
+                    bulan: "Rotasi 1 (Bulan Jan - Feb)",
+                    fase: "Pembenahan Lahan & Struktur Tanah",
+                    produk: "AgroPalm™ HUMIC-VITAL",
+                    dosis: `${dosisHumic} Kg / Batang`,
+                    total: `${qtyHumic} Ember (10 Kg)`,
+                    biaya: biayaHumic,
+                    desc: "Memperbaiki pH tanah Babel yang asam, mengaktifkan mikroba baik, serta mengikat kelembapan pada lahan berpasir bekas tambang."
+                });
+            }
+
+            // JEDA GULMA: Aplikasi Herbisida (Bulan Mar - Apr) - Jika dipilih kombinasi atau herbisida saja
+            if (fokus === 'herbisida-saja' || fokus === 'kombinasi') {
+                const dosisHerbi = 0.05; // Liter per batang (aplikasi piringan)
+                const qtyHerbi = Math.ceil((totalPohon * dosisHerbi) / 5); // Jerigen 5 Liter
+                const biayaHerbi = qtyHerbi * 380000;
+                totalBiayaSetahun += biayaHerbi;
+
+                timeline.push({
+                    bulan: "Jeda Perawatan (Bulan Mar - Apr)",
+                    fase: "Sanitasi Piringan & Pengendalian Gulma",
+                    produk: "AgroPalm™ HERBI-GLYPH 480SL",
+                    dosis: `${(dosisHerbi * 1000).toFixed(0)} ml / Batang (Piringan)`,
+                    total: `${qtyHerbi} Jerigen (5 Liter)`,
+                    biaya: biayaHerbi,
+                    desc: "Membersihkan piringan pohon dari ilalang dan gulma tebal agar penyerapan pupuk rotasi berikutnya 100% terserap ke sawit tanpa terbagi."
+                });
+            }
+
+            // ROTASI 2: Fase Vegetatif / Nutrisi Utama (Tengah Tahun: Bulan Mei - Jun)
+            if (fokus !== 'herbisida-saja') {
+                let dosisNutrisi = 0;
+                let produkNutrisi = "";
+                let hargaNutrisi = 0;
+
+                if (isTBM) {
+                    dosisNutrisi = usia === 'tbm1' ? 1.0 : 1.5;
+                    produkNutrisi = "AgroPalm™ VEGE-GROW";
+                    hargaNutrisi = 445000;
+                } else {
+                    dosisNutrisi = 2.0;
+                    produkNutrisi = "AgroPalm™ NPK-GOLD 13-8-27";
+                    hargaNutrisi = 595000;
+                }
+
+                const qtyNutrisi = Math.ceil((totalPohon * dosisNutrisi) / 50); // Sak 50 Kg
+                const biayaNutrisi = qtyNutrisi * hargaNutrisi;
+                totalBiayaSetahun += biayaNutrisi;
+
+                timeline.push({
+                    bulan: "Rotasi 2 (Bulan Mei - Jun)",
+                    fase: isTBM ? "Pertumbuhan Batang & Pelepah" : "Nutrisi Utama Pelepah & Stamina Pohon",
+                    produk: produkNutrisi,
+                    dosis: `${dosisNutrisi} Kg / Batang`,
+                    total: `${qtyNutrisi} Sak (50 Kg)`,
+                    biaya: biayaNutrisi,
+                    desc: isTBM ? "Merangsang pelebaran helai daun kelapa sawit muda dan mempercepat pertumbuhan pelepah." : "Memperkuat pelepah sawit dewasa agar tidak mudah patah dan menjaga asupan unsur N, P, K tetap seimbang."
+                });
+            }
+
+            // ROTASI 3: Fase Generatif / Booster Pembuahan (Akhir Tahun: Bulan Sept - Okt)
+            if (fokus !== 'herbisida-saja') {
+                let dosisBooster = 0;
+                let produkBooster = "";
+                let hargaBooster = 0;
+
+                if (isTBM) {
+                    dosisBooster = usia === 'tbm1' ? 1.0 : 1.5;
+                    produkBooster = "AgroPalm™ VEGE-GROW";
+                    hargaBooster = 445000;
+                } else if (lahan === 'gambut') {
+                    dosisBooster = 2.0;
+                    produkBooster = "AgroPalm™ PEAT-FORCE";
+                    hargaBooster = 485000;
+                } else {
+                    dosisBooster = 2.5;
+                    produkBooster = "AgroPalm™ BOOSTER-MAX";
+                    hargaBooster = 510000;
+                }
+
+                const qtyBooster = Math.ceil((totalPohon * dosisBooster) / 50); // Sak 50 Kg
+                const biayaBooster = qtyBooster * hargaBooster;
+                totalBiayaSetahun += biayaBooster;
+
+                timeline.push({
+                    bulan: "Rotasi 3 (Bulan Sept - Okt)",
+                    fase: isTBM ? "Penguatan Akar & Batang" : "Booster Pembuahan & Peningkatan Tonase",
+                    produk: produkBooster,
+                    dosis: `${dosisBooster} Kg / Batang`,
+                    total: `${qtyBooster} Sak (50 Kg)`,
+                    biaya: biayaBooster,
+                    desc: isTBM ? "Memantapkan sistem perakaran sawit muda menyongsong panen perdana." : "Merangsang pembentukan buah, meningkatkan berat janjang (BJR), serta mencegah gugur bunga."
+                });
+            }
+
+            // Render Timeline di UI
+            let timelineHtml = "";
+            let totalUnitText = [];
+            let whatsappTextAcc = "";
+
+            timeline.forEach((step, idx) => {
+                totalUnitText.push(step.total);
+                
+                whatsappTextAcc += `*${step.bulan}*\n  - Fase: ${step.fase}\n  - Produk: ${step.produk}\n  - Dosis: ${step.dosis}\n  - Kebutuhan Lahan: ${step.total}\n  - Estimasi: Rp ${step.biaya.toLocaleString('id-ID')}\n\n`;
+
+                timelineHtml += `
+                <div class="relative pl-8 sm:pl-10 border-l-2 border-brand-200 ml-4 pb-4">
+                    <!-- Timeline Dot -->
+                    <div class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-brand-600 border-4 border-white shadow-sm flex items-center justify-center"></div>
+                    
+                    <div class="bg-white p-5 rounded-3xl border border-brand-100 shadow-sm space-y-3">
+                        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                            <span class="text-xs font-extrabold text-brand-700 bg-brand-50 px-3 py-1 rounded-full uppercase tracking-wider">${step.bulan}</span>
+                            <span class="text-sm font-bold text-amber-600">Estimasi: Rp ${step.biaya.toLocaleString('id-ID')}</span>
+                        </div>
+                        
+                        <div>
+                            <h6 class="text-sm font-bold text-earth-900 mb-1">${step.fase}</h6>
+                            <div class="flex flex-wrap gap-2 items-center text-sm font-semibold text-brand-900 mb-2">
+                                <i data-lucide="package" class="w-4 h-4 text-brand-600"></i>
+                                <span>${step.produk}</span>
+                                <span class="text-earth-200">|</span>
+                                <span class="text-xs text-earth-800/80 font-bold bg-amber-50 border border-amber-200/50 px-2 py-0.5 rounded">Dosis: ${step.dosis}</span>
+                            </div>
+                            <p class="text-xs text-earth-800/70 leading-relaxed">${step.desc}</p>
+                        </div>
+                        
+                        <div class="pt-2.5 border-t border-stone-100 flex justify-between items-center text-xs">
+                            <span class="font-semibold text-earth-800/60">Total Kebutuhan Setahun:</span>
+                            <span class="font-bold text-brand-950 bg-brand-50 px-2.5 py-1 rounded-lg">${step.total}</span>
+                        </div>
+                    </div>
+                </div>
+                `;
+            });
+
+            // Set global state
+            calculatedDetails = {
+                hektar: hektar,
+                totalPohon: totalPohon,
+                usiaLabel: usiaLabel,
+                lahanLabel: lahanLabel,
+                totalKebutuhanText: totalUnitText.join(" + "),
+                perkiraanBiaya: totalBiayaSetahun,
+                formattedTimelineText: whatsappTextAcc
+            };
+
+            // Inject Timeline
+            const container = document.getElementById('timeline-container');
+            if (container) {
+                container.innerHTML = timelineHtml;
+            }
+
+            // Update Metadata setahun
+            const elPohon = document.getElementById('res-total-pohon');
+            const elLahanUsia = document.getElementById('res-lahan-usia');
+            const elTotalSetahun = document.getElementById('res-total-setahun');
+            const elBiaya = document.getElementById('res-total-biaya');
+
+            if (elPohon) elPohon.innerText = totalPohon.toLocaleString('id-ID') + " Pohon";
+            if (elLahanUsia) elLahanUsia.innerText = `${lahanLabel}\n(${usiaLabel})`;
+            if (elTotalSetahun) elTotalSetahun.innerText = calculatedDetails.totalKebutuhanText;
+            if (elBiaya) elBiaya.innerText = "Rp " + totalBiayaSetahun.toLocaleString('id-ID');
+
+            // Re-render Lucide icons inside injected content
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+
+            // Reveal Container hasil kalkulasi
+            const elHasilBox = document.getElementById('hasil-kalkulator');
+            if (elHasilBox) {
+                elHasilBox.classList.remove('hidden');
+                // Smooth scroll to results
+                elHasilBox.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // WhatsApp direct link generation from Calendar Schedule output
+        function kirimWaKalkulator() {
+            const waNumber = "6281234567890"; // Ganti dengan nomor sales Babel Anda
+            
+            const messageText = `Halo Admin AgroPalm Bangka Belitung,\n\nSaya telah melakukan simulasi *Jadwal Pemupukan & Herbisida Tahunan* untuk kebun sawit saya di Babel.\n\n*DATA KEBUN:*\n- Luas Lahan: ${calculatedDetails.hektar} Ha\n- Jumlah Pohon: ${calculatedDetails.totalPohon.toLocaleString('id-ID')} Batang\n- Kondisi: ${calculatedDetails.lahanLabel} (${calculatedDetails.usiaLabel})\n\n-----------------------------------------\n*REKOMENDASI JADWAL ROTASI TAHUNAN:*\n\n${calculatedDetails.formattedTimelineText}*ESTIMASI TOTAL ANGGARAN SETAHUN:* \n👉 *Rp ${calculatedDetails.perkiraanBiaya.toLocaleString('id-ID')}*\n\nMohon dibantu konfirmasi ketersediaan paket pemupukan tahunan ini di gudang Babel terdekat serta jadwal survei agronomis lokal. Terima kasih!`;
+            
+            const encodedText = encodeURIComponent(messageText);
+            const waUrl = `https://api.whatsapp.com/send?phone=${waNumber}&text=${encodedText}`;
+            window.open(waUrl, '_blank');
+        }
+
+        // Auto-select product on Click "Tanya Harga"
+        function setProductInterest(productName) {
+            const selectEl = document.getElementById('form-product');
+            if (!selectEl) return;
+            for (let i = 0; i < selectEl.options.length; i++) {
+                if (selectEl.options[i].value.includes(productName) || productName.includes(selectEl.options[i].value)) {
+                    selectEl.selectedIndex = i;
+                    break;
+                }
+            }
+            // Smooth scroll to contact
+            const contactSec = document.getElementById('kontak');
+            if (contactSec) {
+                contactSec.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Form Submit Handler (Redirects info to WhatsApp)
+        function handleFormSubmit(event) {
+            event.preventDefault();
+
+            const nama = document.getElementById('form-name').value;
+            const phone = document.getElementById('form-phone').value;
+            const lokasi = document.getElementById('form-location').value;
+            const produk = document.getElementById('form-product').value;
+            const pesan = document.getElementById('form-message').value;
+
+            // WhatsApp formatting
+            const waNumber = "6281234567890"; // Ganti dengan nomor sales Anda yang sebenarnya
+            const text = `Halo Admin AgroPalm Bangka Belitung,\n\nSaya tertarik untuk konsultasi pemesanan produk perkebunan.\n\nBerikut data diri saya:\n- *Nama*: ${nama}\n- *Nomor HP*: ${phone}\n- *Lokasi Kebun (Kec/Kab)*: ${lokasi} (Babel)\n- *Merek yang Diminati*: ${produk}\n\n*Pesan / Kondisi Lahan*: ${pesan || '-'}\n\nMohon dibantu informasi penawaran harga terbaik dan pengapalan ke lokasi kebun saya. Terima kasih.`;
+            
+            const encodedText = encodeURIComponent(text);
+            const waUrl = `https://api.whatsapp.com/send?phone=${waNumber}&text=${encodedText}`;
+
+            // Redirect ke WhatsApp
+            window.open(waUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
